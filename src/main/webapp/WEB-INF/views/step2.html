@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+    <head>
+        <meta charset="UTF-8">
+        <title>Title</title>
+    </head>
+    <body>
+        <h2>Bước 2 - Thông tin gian hàng</h2>
+        <form th:action="@{/register/step2}" method="post" th:object="${sellerForm}">
+            Tên shop: <input type="text" th:field="*{shopName}" required><br>
+            Địa chỉ: <input type="text" th:field="*{shopAddress}" required><br>
+            <button type="submit">Tiếp</button>
+        </form>
+    </body>
+</html>

@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+    <head>
+        <meta charset="UTF-8">
+        <title>Title</title>
+    </head>
+    <body>
+        <h2>Bước 3 - Xác nhận</h2>
+
+        <p>Tên: <span th:text="${data.fullName}"></span></p>
+        <p>Email: <span th:text="${data.email}"></span></p>
+        <p>Shop: <span th:text="${data.shopName}"></span></p>
+        <p>Địa chỉ: <span th:text="${data.shopAddress}"></span></p>
+
+        <form th:action="@{/register/complete}" method="post">
+            <button type="submit">Hoàn tất</button>
+        </form>
+    </body>
+</html>
